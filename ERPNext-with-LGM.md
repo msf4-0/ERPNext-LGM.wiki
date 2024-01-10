@@ -1,5 +1,4 @@
-# ERPNext with LGM
-## Table of Content
+# Table of Content
 1. Populate required doctypes 
 2. Create your first Technological Request Sheet
 3. Guide to measure weight to work order
