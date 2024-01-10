@@ -1,4 +1,5 @@
 ## Welcome to the ERPNext-LGM wiki!
+This wiki serves the purpose of guiding the user step by step to use ERPNext in conjunction with LGM doctypes. 
 
 ## Table of Content
 1. [Prerequisite: Populating Doctypes](https://github.com/msf4-0/ERPNext-LGM/wiki/Prerequisite:-Populating-Doctypes) 
