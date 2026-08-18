@@ -17,7 +17,7 @@ Among the most relevant ones include:
 
 The Work Order LGM and Job Card LGM Doctypes do not replace the regular ERPNext versions. These are entirely separate Doctypes.
 
-In addition, additional custom fields have been added to original Doctypes, such as Stock Entry. These fields can be found in the production repo's code, under erpnext/hooks.py, in the "fixtures" list.
+While none of the functionality of the original Doctypes that come by default with ERPNext V12 have changed, additional custom fields have been added to original Doctypes, such as Stock Entry. They are used to keep track of which Work Order LGM they are associated with the check for duplicates, among other options. These fields can be found in the production repo's code, under erpnext/hooks.py, in the "fixtures" list. When backing up and importing data between different versions, this could cause a schema mismatch, and could cause unexpected behaviour with the data. Please check data after restores.
 
 For developers, it is important to note that these changes are NOT done as a custom app - these are custom Doctypes directly added into ERPNext, which might cause differences during development compared to a custom app. In addition, a lot of advice found online for ERPNext V16 may not necessarily apply to ERPNext V12, so it is recommended to take advice with a grain of salt and test thoroughly before pushing to production.
 
