@@ -6,6 +6,21 @@ This project was initiated in December 2023, and was closed on February 2024 as 
 
 Thus, most of the information here is based on what the new maintainer has been able to piece together, for archival and future reference purposes.
 
+# Modifications
+
+This modified version is created to have customised features tailored to LGM's rubber manufacturing workflow, created by forking ERPNext V12 and adding custom LGM Doctypes to it under the "projects" module. These custom Doctypes usually have "LGM" at the end of their names. 
+
+Among the most relevant ones include:
+- Technological Request Sheets LGM (Substitute for Bill of Materials with no routing, as rubber manufacturing workflow is already predefined)
+- Work Order LGM
+- Job Card LGM
+
+The Work Order LGM and Job Card LGM Doctypes do not replace the regular ERPNext versions. These are entirely separate Doctypes.
+
+In addition, additional custom fields have been added to original Doctypes, such as Stock Entry. These fields can be found in the production repo's code, under erpnext/hooks.py, in the "fixtures" list.
+
+For developers, it is important to note that these changes are NOT done as a custom app - these are custom Doctypes directly added into ERPNext, which might cause differences during development compared to a custom app. In addition, a lot of advice found online for ERPNext V16 may not necessarily apply to ERPNext V12, so it is recommended to take advice with a grain of salt and test thoroughly before pushing to production.
+
 # Workflow
 
 <img width="1080" height="607" alt="image" src="https://github.com/user-attachments/assets/f1be3670-e298-4fed-8f68-b75289b075d9" />
