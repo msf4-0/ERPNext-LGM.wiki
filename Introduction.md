@@ -1,10 +1,17 @@
 # Background
 
+## History
+
 This is a version of ERPNext V12, made by Selangor Human Resource Development Center (SHRDC) for Lembaga Getah Malaysia (LGM), in conjunction with SHRDC's training program for ERPNext.
 
 This project was initiated in December 2023, and was closed on February 2024 as completed. This project was then re-opened in July 2026, to add a few additional features as requested by LGM. The project has since changed hands when it was re-opened, which is when this updated version of the Wiki is made. 
 
 Thus, most of the information here is based on what the new maintainer has been able to piece together, for archival and future reference purposes.
+
+### 2024
+Project was completed and closed. The production repository was hosted on the previous maintainer's personal GitHub account, with the Docker image of a stable build also hosted by their Docker Hub account. 
+
+It appears a major overhaul happened between January - February, which created a comparably different version compared to the tied to the Docker image left behind. It had the inclusion of more Doctypes such as "Stages", which replaced the compounding and curing components inside the Technological Request Sheets. However, when the latest version of this was reviewed on GitHub, it was significantly incomplete, with many breaking issues. However, everyone who was involved in the project said it was working properly. Thus, it is strongly suspected that a properly working overhaul version was actually completed with local commits, but the commits were not pushed to the cloud repository, nor uploaded as a Docker image. Upon checking, the previous maintainer no longer has access to their local repository files, so it is reasonable to assume that the remaining local commits are lost to time.
 
 # Modifications
 
