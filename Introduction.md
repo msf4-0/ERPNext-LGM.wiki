@@ -11,7 +11,16 @@ Thus, most of the information here is based on what the new maintainer has been 
 ### 2024
 Project was completed and closed. The production repository was hosted on the previous maintainer's personal GitHub account, with the Docker image of a stable build also hosted by their Docker Hub account. 
 
-It appears a major overhaul happened between January - February, which created a comparably different version compared to the tied to the Docker image left behind. It had the inclusion of more Doctypes such as "Stages", which replaced the compounding and curing components inside the Technological Request Sheets. However, when the latest version of this was reviewed on GitHub, it was significantly incomplete, with many breaking issues. However, everyone who was involved in the project said it was working properly. Thus, it is strongly suspected that a properly working overhaul version was actually completed with local commits, but the commits were not pushed to the cloud repository, nor uploaded as a Docker image. Upon checking, the previous maintainer no longer has access to their local repository files, so it is reasonable to assume that the remaining local commits are lost to time.
+It appears a major overhaul happened between January - February, which created a comparably different version compared to the Docker image left behind. It had the inclusion of more Doctypes such as "Stages", which replaced the compounding and curing components inside the Technological Request Sheets. However, when the latest version of this was reviewed on GitHub, it was significantly incomplete, with many breaking issues. However, everyone who was involved in the project said it was working properly. Thus, it is strongly suspected that a properly working overhaul version was actually completed with local commits, but the commits were not pushed to the cloud repository, nor uploaded as a Docker image. Upon checking, the previous maintainer no longer has access to their local repository files, so it is reasonable to assume that the remaining local commits are lost to time.
+
+### 2026
+LGM has been testing the system, but has not put it into production yet. LGM staff have also been trying to make NodeRed integrations into the server to allow for additional simple features or workarounds. LGM reached out to SHRDC to ask if it is possible to implement the following:
+- Insufficient material detection + material transfer page prompt
+- Splitting job cards based on ingredient type, not mixer numbers
+- In-progress/Completed statuses for the Work Order
+- Automatic stock entry/issue for materials + product item based on Work Order reference number
+
+The production repository which was previously under the previous maintainer's account, has now been forked under SHRDC's msf4 account. The incomplete commits for the overhauled version have been archived with the tag archive/incomplete-overhaul, and the main branch has been rolled back to the last know stable version (the one in January, where the Docker image was based on), and the new features were built on top of this.
 
 # Modifications
 
