@@ -19,6 +19,10 @@ LGM has been testing the system, but has not put it into production yet. LGM sta
 - Splitting job cards based on ingredient type, not mixer numbers
 - In-progress/Completed statuses for the Work Order
 - Automatic stock entry/issue for materials + product item based on Work Order reference number
+- Relabeling of certain fields, mainly replacing 'mixer' -> 'mix'
+- Extra WIP warehouse for unused work order materials
+- Functionality to cancel work orders, and refund materials from unused work orders
+- Removal of unnecessary "ingredient density" field for compounding ingredients
 
 The production repository which was previously under the previous maintainer's account, has now been forked under SHRDC's msf4 account. The incomplete commits for the overhauled version have been archived with the tag archive/incomplete-overhaul, and the main branch has been rolled back to the last know stable version (the one in January, where the Docker image was based on), and the new features were built on top of this.
 
