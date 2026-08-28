@@ -49,11 +49,13 @@ While none of the functionality of the original Doctypes that come by default wi
 
 For developers, it is important to note that these changes are NOT done as a custom app - these are custom Doctypes directly added into ERPNext, which might cause differences during development compared to a custom app. In addition, a lot of advice found online for ERPNext V16 may not necessarily apply to ERPNext V12, so it is recommended to take advice with a grain of salt and test thoroughly before pushing to production.
 
-# Workflow
+# Workflow Overview
 
 <img width="1080" height="607" alt="image" src="https://github.com/user-attachments/assets/f1be3670-e298-4fed-8f68-b75289b075d9" />
 
 1. A Technological Request Sheet is created, alongside the other Doctypes necessary for submission (Ingredients, Factory, Mixer, Rheometer, etc.). The user fills in the weight of the compounding/curing ingredients for each mix, and fills in the mixing/curing process details where applicable.
-2. A Work Order LGM is created from the Technological Request Sheet, where most of the values are carried over. The user fills in the source warehouses for each ingredient for each mix, which will be used to create a stock entry transfer of the ingredients from the selected source materials to the WIP warehouse.
-3. Multiple Job Card LGM copies (1 for compounding, 1 for curing) are created from the Work Order LGM. The user starts the timer in the top right corner to begin the shift, fills in the actual weight of each mix, and completes the job by stopping the timer by pressing the same button at the end of the shift. The completed job card is then submitted. The ingredients for each job card are then consumed via Material Issue based on the actual weight.
+2. A Work Order LGM is created from the Technological Request Sheet, where most of the values are carried over. The user fills in the source warehouses for each ingredient for each mix, which will be used to create a material transfer stock entry of the ingredients from the selected source materials to the WIP warehouse, acting as a reservation for the ingredients.
+3. Multiple Job Card LGM copies (1 for compounding, 1 for curing) are created from the Work Order LGM. The user starts the timer in the top right corner to begin the shift, fills in the actual weight of each mix, and completes the job by stopping the timer by pressing the same button at the end of the shift. The completed job card is then submitted. The ingredients for each job card are then consumed via Material Issue based on the actual weight, and leftover ingredients are sent to the unused warehouse.
 4. After all Job Card LGMs are completed, the parent Work Order LGM will also be completed, and reference product items (1 for each mix) will be created based on the Reference No set in the parent Technological Request Sheet and sent to the Finished Goods warehouse.
+
+Note: Work Orders can be cancelled, upon which unsubmitted job cards will have their reserved ingredients in the WIP warehouse released to the Unused WIP warehouse. In reality, both warehouses are part of the same warehouse (Bilik Menimbang in the real world), this separation only exists to keep track of which ingredients in the Bilik Menimbang are reserved and which ones aren't.
