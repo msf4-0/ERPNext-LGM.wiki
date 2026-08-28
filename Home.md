@@ -7,10 +7,10 @@ This Wiki has been updated to reflect the workflow from the 2026 version, but th
 0. [Introduction](https://github.com/msf4-0/ERPNext-LGM/wiki/0.-Introduction)
 
 ## Table of Contents (ARCHIVED, OLD INCOMPLETE OVERHAUL VERSION)
-1. [Prerequisite: Populating Doctypes](https://github.com/msf4-0/ERPNext-LGM/wiki/1.-Prerequisite:-Populating-Doctypes)
-2. [Creating Your First Technological Request Sheet](https://github.com/msf4-0/ERPNext-LGM/wiki/2.-Creating-Your-First-Technological-Request-Sheet)
-3. [Creating Stages for Request Sheet](https://github.com/msf4-0/ERPNext-LGM/wiki/3.-Create-Stages-for-Request-Sheet)
-4. [Create Work Order LGM For Request Sheet](https://github.com/msf4-0/ERPNext-LGM/wiki/4.-Create-Work-Order-LGM-For-Request-Sheet)
-5. [Creating and Completing Job Cards LGM](https://github.com/msf4-0/ERPNext-LGM/wiki/5.-Creating-and-Completing-Job-Cards-LGM)
-6. [Guide to Set Up Weight Fetching from Node‐RED to ERPNext](https://github.com/msf4-0/ERPNext-LGM/wiki/Guide-to-Set-Up-Weight-Fetching-from-Node%E2%80%90RED-to-ERPNext)
+1. [Prerequisite: Populating Doctypes](https://github.com/msf4-0/ERPNext-LGM/wiki/ARCHIVED-1.-Prerequisite:-Populating-Doctypes)
+2. [Creating Your First Technological Request Sheet](https://github.com/msf4-0/ERPNext-LGM/wiki/ARCHIVED-2.-Creating-Your-First-Technological-Request-Sheet)
+3. [Creating Stages for Request Sheet](https://github.com/msf4-0/ERPNext-LGM/wiki/ARCHIVED-3.-Create-Stages-for-Request-Sheet)
+4. [Create Work Order LGM For Request Sheet](https://github.com/msf4-0/ERPNext-LGM/wiki/ARCHIVED-4.-Create-Work-Order-LGM-For-Request-Sheet)
+5. [Creating and Completing Job Cards LGM](https://github.com/msf4-0/ERPNext-LGM/wiki/ARCHIVED-5.-Creating-and-Completing-Job-Cards-LGM)
+6. [Guide to Set Up Weight Fetching from Node‐RED to ERPNext](https://github.com/msf4-0/ERPNext-LGM/wiki/ARCHIVED-6.-Guide-to-Set-Up-Weight-Fetching-from-Node%E2%80%90RED-to-ERPNext)
 
