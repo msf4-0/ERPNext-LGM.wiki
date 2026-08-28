@@ -1,7 +1,12 @@
 ## Welcome to the ERPNext-LGM wiki!
 This wiki serves the purpose of guiding the user step by step to use ERPNext in conjunction with LGM doctypes. 
 
-## Table of Content
+This Wiki has been updated to reflect the workflow from the 2026 version, but the incomplete overhaul details from the 2024 version have been archived. Please ensure you select the correct version to read.
+
+## Table of Contents (2026 version, current)
+0. [Introduction](https://github.com/msf4-0/ERPNext-LGM/wiki/0.-Introduction)
+
+## Table of Contents (ARCHIVED, OLD INCOMPLETE OVERHAUL VERSION)
 1. [Prerequisite: Populating Doctypes](https://github.com/msf4-0/ERPNext-LGM/wiki/1.-Prerequisite:-Populating-Doctypes)
 2. [Creating Your First Technological Request Sheet](https://github.com/msf4-0/ERPNext-LGM/wiki/2.-Creating-Your-First-Technological-Request-Sheet)
 3. [Creating Stages for Request Sheet](https://github.com/msf4-0/ERPNext-LGM/wiki/3.-Create-Stages-for-Request-Sheet)
