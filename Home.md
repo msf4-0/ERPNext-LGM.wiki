@@ -5,6 +5,10 @@ This Wiki has been updated to reflect the workflow from the 2026 version, but th
 
 ## Table of Contents (2026 version, current)
 0. [Introduction](https://github.com/msf4-0/ERPNext-LGM/wiki/0.-Introduction)
+1. [Setup](https://github.com/msf4-0/ERPNext-LGM/wiki/1.-Setup)
+2. [Technological Request Sheets LGM](https://github.com/msf4-0/ERPNext-LGM/wiki/2.-Technological-Request-Sheets-LGM)
+3. [Work Order LGM](https://github.com/msf4-0/ERPNext-LGM/wiki/3.-Work-Order-LGM)
+4. [Job Card LGM](https://github.com/msf4-0/ERPNext-LGM/wiki/4.-Job-Card-LGM)
 
 ## Table of Contents (ARCHIVED, OLD INCOMPLETE OVERHAUL VERSION)
 1. [Prerequisite: Populating Doctypes](https://github.com/msf4-0/ERPNext-LGM/wiki/ARCHIVED-1.-Prerequisite:-Populating-Doctypes)
